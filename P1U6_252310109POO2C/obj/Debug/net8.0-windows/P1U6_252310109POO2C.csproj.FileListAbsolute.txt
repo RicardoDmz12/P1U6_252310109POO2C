@@ -1,0 +1,16 @@
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\bin\Debug\net8.0-windows\P1U6_252310109POO2C.exe
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\bin\Debug\net8.0-windows\P1U6_252310109POO2C.deps.json
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\bin\Debug\net8.0-windows\P1U6_252310109POO2C.runtimeconfig.json
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\bin\Debug\net8.0-windows\P1U6_252310109POO2C.dll
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\bin\Debug\net8.0-windows\P1U6_252310109POO2C.pdb
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.Form1.resources
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.csproj.GenerateResource.cache
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.AssemblyInfoInputs.cache
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.AssemblyInfo.cs
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.csproj.CoreCompileInputs.cache
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.dll
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\refint\P1U6_252310109POO2C.dll
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.pdb
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\P1U6_252310109POO2C.genruntimeconfig.cache
+C:\Users\ricar\source\repos\P1U6_252310109POO2C\P1U6_252310109POO2C\obj\Debug\net8.0-windows\ref\P1U6_252310109POO2C.dll
